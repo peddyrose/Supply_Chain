@@ -1,0 +1,38 @@
+warehouse_code,city,country_code,region,facility_type,capacity_units
+WH-ANR-01,Antwerp,BE,Europe,Cross-dock,73000
+WH-ATL-01,Atlanta,US,North America,Distribution Center,349000
+WH-ATL-02,Atlanta,US,North America,Regional Hub,314000
+WH-BOM-01,Mumbai,IN,Asia-Pacific,Distribution Center,93000
+WH-CDG-01,Paris,FR,Europe,Regional Hub,117000
+WH-CHI-01,Chicago,US,North America,Regional Hub,243000
+WH-CHI-02,Chicago,US,North America,Distribution Center,202000
+WH-CMH-01,Columbus,US,North America,Cross-dock,77000
+WH-DFW-01,Dallas,US,North America,Regional Hub,168000
+WH-DXB-01,Dubai,AE,Middle East,Distribution Center,392000
+WH-EWR-01,Newark,US,North America,Cross-dock,141000
+WH-FRA-01,Frankfurt,DE,Europe,Regional Hub,152000
+WH-GRU-01,Sao Paulo,BR,South America,Distribution Center,335000
+WH-HAM-01,Hamburg,DE,Europe,Distribution Center,367000
+WH-JNB-01,Johannesburg,ZA,Africa,Cross-dock,107000
+WH-LAX-01,Los Angeles,US,North America,Regional Hub,172000
+WH-LAX-02,Los Angeles,US,North America,Distribution Center,344000
+WH-LON-01,London,GB,Europe,Distribution Center,344000
+WH-MAD-01,Madrid,ES,Europe,Distribution Center,184000
+WH-MEL-01,Melbourne,AU,Asia-Pacific,Distribution Center,315000
+WH-MEM-01,Memphis,US,North America,Distribution Center,150000
+WH-MIA-01,Miami,US,North America,Distribution Center,123000
+WH-MIL-01,Milan,IT,Europe,Distribution Center,380000
+WH-MTY-01,Monterrey,MX,North America,Regional Hub,272000
+WH-RNO-01,Reno,US,North America,Regional Hub,321000
+WH-RTM-01,Rotterdam,NL,Europe,Regional Hub,124000
+WH-RTM-02,Rotterdam,NL,Europe,Distribution Center,47000
+WH-SCL-01,Santiago,CL,South America,Distribution Center,46000
+WH-SEA-01,Seattle,US,North America,Regional Hub,290000
+WH-SHA-01,Shanghai,CN,Asia-Pacific,Regional Hub,148000
+WH-SIN-01,Singapore,SG,Asia-Pacific,Distribution Center,226000
+WH-SIN-02,Singapore,SG,Asia-Pacific,Regional Hub,295000
+WH-SYD-01,Sydney,AU,Asia-Pacific,Distribution Center,316000
+WH-TYO-01,Tokyo,JP,Asia-Pacific,Distribution Center,104000
+WH-WAW-01,Warsaw,PL,Europe,Regional Hub,246000
+WH-YVR-01,Vancouver,CA,North America,Distribution Center,266000
+WH-YYZ-01,Toronto,CA,North America,Distribution Center,244000

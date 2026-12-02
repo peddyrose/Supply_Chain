@@ -1,0 +1,11 @@
+event_id,event_name,event_type,start_date,end_date,affected_modes,affected_origins,affected_destinations,delay_probability_uplift,max_extra_delay_days,freight_rate_uplift,note
+EV-01,Red Sea / Suez diversions,Geopolitical / Chokepoint,15/12/2023,31/12/2024,Ocean,"CN, IN, SG, JP, BD, VN, AE","BE, NL, DE, GB, FR, ES, IT, PL",0.3,14,0.9,Event window approximates a real-world episode; impact size is simulated
+EV-02,Panama Canal drought restrictions,Weather / Chokepoint,01/06/2023,31/03/2024,Ocean,"CN, IN, SG, JP, BD, VN","USNYC, USEWR, USORF, USSAV, USCHS, USMIA, USHOU",0.12,7,0.15,Event window approximates a real-world episode; impact size is simulated
+EV-03,US East/Gulf port labour strike (simulated),Labour,01/10/2024,15/11/2024,Ocean,Any,"USNYC, USEWR, USORF, USSAV, USCHS, USMIA, USHOU",0.35,10,0.1,Event window approximates a real-world episode; impact size is simulated
+EV-04,"Tariff front-loading congestion, US West Coast",Trade policy / Congestion,01/04/2025,31/07/2025,Ocean,CN,"USLAX, USOAK, USSEA",0.15,6,0.25,Event window approximates a real-world episode; impact size is simulated
+EV-05,Lunar New Year slowdown 2023,Seasonal,14/01/2023,10/02/2023,"Ocean, Air, Rail, LTL Trucking",CN,Any,0.1,5,0.05,Event window approximates a real-world episode; impact size is simulated
+EV-06,Lunar New Year slowdown 2024,Seasonal,03/02/2024,28/02/2024,"Ocean, Air, Rail, LTL Trucking",CN,Any,0.1,5,0.05,Event window approximates a real-world episode; impact size is simulated
+EV-07,Lunar New Year slowdown 2025,Seasonal,22/01/2025,17/02/2025,"Ocean, Air, Rail, LTL Trucking",CN,Any,0.1,5,0.05,Event window approximates a real-world episode; impact size is simulated
+EV-08,Atlantic hurricane season 2023,Weather,15/08/2023,15/10/2023,"Ocean, LTL Trucking, Rail",Any,"USHOU, USMIA, USSAV, USCHS, USATL",0.07,4,0.03,Event window approximates a real-world episode; impact size is simulated
+EV-09,Atlantic hurricane season 2024,Weather,15/08/2024,15/10/2024,"Ocean, LTL Trucking, Rail",Any,"USHOU, USMIA, USSAV, USCHS, USATL",0.07,4,0.03,Event window approximates a real-world episode; impact size is simulated
+EV-10,Atlantic hurricane season 2025,Weather,15/08/2025,15/10/2025,"Ocean, LTL Trucking, Rail",Any,"USHOU, USMIA, USSAV, USCHS, USATL",0.07,4,0.03,Event window approximates a real-world episode; impact size is simulated

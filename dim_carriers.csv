@@ -1,0 +1,49 @@
+carrier_id,carrier_name,transit_mode,service_tier
+CAR-001,AF-KLM Martinair Cargo,Air,Standard
+CAR-002,Atlas Air,Air,Premium
+CAR-003,BNSF Railway,Rail,Standard
+CAR-004,BlueGrace Logistics,LTL Trucking,Premium
+CAR-005,CMA CGM,Ocean,Premium
+CAR-006,CN Rail,Rail,Premium
+CAR-007,COSCO Shipping,Ocean,Standard
+CAR-008,CPKC Rail,Rail,Standard
+CAR-009,CSX Transportation,Rail,Standard
+CAR-010,Cathay Cargo,Air,Economy
+CAR-011,China Railway Express,Rail,Standard
+CAR-012,DB Cargo,Rail,Economy
+CAR-013,DB Schenker,LTL Trucking,Standard
+CAR-014,DHL Express,Air,Premium
+CAR-015,DHL Freight,LTL Trucking,Premium
+CAR-016,DSV Road,LTL Trucking,Standard
+CAR-017,Dachser,LTL Trucking,Standard
+CAR-018,Emirates SkyCargo,Air,Standard
+CAR-019,Estes Express Lines,LTL Trucking,Premium
+CAR-020,Evergreen Marine,Ocean,Standard
+CAR-021,FedEx Express,Air,Standard
+CAR-022,GLS,LTL Trucking,Standard
+CAR-023,Geodis,LTL Trucking,Standard
+CAR-024,HMM,Ocean,Premium
+CAR-025,Hapag-Lloyd,Ocean,Standard
+CAR-026,Kerry Logistics,LTL Trucking,Economy
+CAR-027,Korean Air Cargo,Air,Standard
+CAR-028,Kuehne+Nagel Rail,Rail,Standard
+CAR-029,Lufthansa Cargo,Air,Standard
+CAR-030,MSC,Ocean,Standard
+CAR-031,Maersk,Ocean,Premium
+CAR-032,Norfolk Southern,Rail,Standard
+CAR-033,Ocean Network Express,Ocean,Premium
+CAR-034,Old Dominion Freight Line,LTL Trucking,Standard
+CAR-035,Qatar Airways Cargo,Air,Premium
+CAR-036,R+L Carriers,LTL Trucking,Economy
+CAR-037,Rail Cargo Group,Rail,Premium
+CAR-038,SBB Cargo,Rail,Standard
+CAR-039,Saia LTL Freight,LTL Trucking,Standard
+CAR-040,Singapore Airlines Cargo,Air,Economy
+CAR-041,Southeastern Freight Lines,LTL Trucking,Economy
+CAR-042,TForce Freight,LTL Trucking,Premium
+CAR-043,Turkish Cargo,Air,Premium
+CAR-044,UPS Airlines,Air,Standard
+CAR-045,Union Pacific,Rail,Premium
+CAR-046,XPO Logistics,LTL Trucking,Premium
+CAR-047,Yang Ming,Ocean,Premium
+CAR-048,ZIM,Ocean,Premium
