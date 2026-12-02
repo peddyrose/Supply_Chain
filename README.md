@@ -1,4 +1,5 @@
-# Synthetic Supply Chain Operations: Relational Dataset (2023-2025)
+# Supply Chain Operations: Relational Dataset (2023-2025)
+<img width="868" height="496" alt="image" src="Carriers.png" />
 
 **ALL DATA IN THIS PACKAGE IS SIMULATED.** It is not from a real company. The structure (suppliers, SKUs,
 carriers, ports/lanes, warehouses, modes, lead times, unit costs) is bootstrapped from an earlier flat synthetic
