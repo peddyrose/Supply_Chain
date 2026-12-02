@@ -1,5 +1,5 @@
 # Supply Chain Operations: Relational Dataset (2023-2025)
-<img width="868" height="496" alt="image" src="Carriers.png" />
+
 
 **ALL DATA IN THIS PACKAGE IS SIMULATED.** It is not from a real company. The structure (suppliers, SKUs,
 carriers, ports/lanes, warehouses, modes, lead times, unit costs) is bootstrapped from an earlier flat synthetic
@@ -7,6 +7,8 @@ file. Dates, delays, defects, shortfalls, cancellations, freight cost and invent
 probabilistic rules, seasonality and named disruption events. Disruption windows approximate real episodes,
 but their impact sizes are simulated. Do not present findings as real-world business conclusions.
 Reproduce with `python generate_data.py <original_flat_csv> <output_folder>` (seed 42).
+
+<img width="868" height="496" alt="image" src="Carriers.png" />
 
 ## Tables (11)
 | Table | Rows | Grain / key |
